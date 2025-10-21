@@ -1,0 +1,18 @@
+<main class="col-lg-10 col-md-9 ms-sm-auto px-md-4 py-4">
+  <h1 class="mb-4" style="color: var(--magenta-retro);">Panel de Control - Synthwave</h1>
+
+  <div class="row">
+    <div class="col-md-6 col-xl-3" *ngFor="let s of stats">
+      <app-stats-card [title]="s.title" [value]="s.value" [subtitle]="s.subtitle" [valueColor]="s.color"></app-stats-card>
+    </div>
+  </div>
+
+  <div class="row mt-4">
+    <div class="col-lg-8">
+      <app-chart-card></app-chart-card>
+    </div>
+    <div class="col-lg-4">
+      <app-activity-list [activities]="activities"></app-activity-list>
+    </div>
+  </div>
+</main>

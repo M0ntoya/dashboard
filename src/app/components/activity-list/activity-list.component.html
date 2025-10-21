@@ -1,0 +1,11 @@
+<div class="card card-electro">
+  <div class="card-body">
+    <h5 class="card-title">Actividad Reciente</h5>
+    <ul class="list-group list-group-flush" style="background: none;">
+      <li *ngFor="let a of activities" class="list-group-item"
+          style="background: none; border-color: rgba(255,255,255,0.1); color: var(--gris-cosmico);">
+        <span [innerHTML]="a"></span>
+      </li>
+    </ul>
+  </div>
+</div>

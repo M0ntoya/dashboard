@@ -1,1 +1,44 @@
 /* You can add global styles to this file, and also import other style files */
+/* src/styles.css */
+:root {
+  --purpura-profundo: #1C122C;
+  --magenta-retro: #F569B6;
+  --azul-electrico: #4DFFFF;
+  --naranja-atardecer: #FF9A4D;
+  --gris-cosmico: #C4C4C4;
+}
+
+body {
+  background-color: var(--purpura-profundo);
+  color: var(--gris-cosmico);
+  margin: 0;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Reglas de card-electro, btn-neon, user-avatar, sidebar, nav-link, etc. */
+/* Mueve aquí las clases .sidebar, .nav-link, .card-electro, .btn-neon, .user-avatar ... */
+.sidebar {
+  height: 100vh;
+  background-color: var(--purpura-profundo);
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 20px;
+}
+.nav-link {
+  color: var(--gris-cosmico) !important;
+  border-left: 3px solid transparent;
+  margin-bottom: 5px;
+}
+.nav-link:hover, .nav-link.active {
+  color: var(--azul-electrico) !important;
+  border-left-color: var(--magenta-retro);
+  background-color: rgba(245, 105, 182, 0.1);
+}
+.user-avatar { width:80px; height:80px; border-radius:50%; border:3px solid var(--naranja-atardecer); object-fit:cover; margin-bottom:10px; }
+.card-electro {
+  background-color: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.15);
+  color: var(--gris-cosmico);
+  margin-bottom: 20px;
+}
+.btn-neon { background-color: var(--magenta-retro); color: white; font-weight: bold; border:none; box-shadow: 0 0 5px rgba(245,105,182,0.5); transition: all .3s;}
+.btn-neon:hover { background-color: var(--naranja-atardecer); box-shadow: 0 0 8px rgba(255,154,77,0.7); }
